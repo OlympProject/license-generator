@@ -1,0 +1,25 @@
+name: license_admin
+description: Local Olymp license admin desktop app.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  crypto: ^3.0.6
+  file_selector: ^1.0.3
+  flutter:
+    sdk: flutter
+  license_core:
+    path: ../../packages/license_core
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  lints: ^6.1.0
+
+flutter:
+  uses-material-design: true

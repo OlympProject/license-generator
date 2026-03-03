@@ -1,0 +1,16 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+**/build/
+**/.dart_tool/
+.idea/
+.vscode/
+*.iml
+
+.secrets/
+
